@@ -1,1 +1,2 @@
-# odin-recipes
+This is my first project from The Odin Project.
+For my first project I will showcase my basic HTML skills by building a basic recipe website. The website will consist of a main index page which will have links to a few recipes.
